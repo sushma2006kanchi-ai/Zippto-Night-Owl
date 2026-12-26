@@ -1,0 +1,107 @@
+{
+    "model": "Poisson GEE with exchangeable correlation",
+    "standard_errors": "Robust",
+    "customer_level_clustering": true,
+    "adjusted_for": [
+        "City",
+        "Signup tenure"
+    ],
+    "customers": 42000,
+    "customer_week_observations": 336000,
+    "eligible_night_orders": 29343,
+    "weekly_adjusted_effects": [
+        {
+            "week_number": 1,
+            "adjusted_rate_ratio": 1.3661816819894357,
+            "adjusted_lift_percentage": 36.618168198943565,
+            "ci_lower_lift_percentage": 27.0050657760444,
+            "ci_upper_lift_percentage": 46.9588930802737,
+            "p_value": 5.213820097269038e-17
+        },
+        {
+            "week_number": 2,
+            "adjusted_rate_ratio": 1.272298109110965,
+            "adjusted_lift_percentage": 27.229810911096507,
+            "ci_lower_lift_percentage": 18.253951649702117,
+            "ci_upper_lift_percentage": 36.886967062416545,
+            "p_value": 1.1053509983827024e-10
+        },
+        {
+            "week_number": 3,
+            "adjusted_rate_ratio": 1.1208324800282548,
+            "adjusted_lift_percentage": 12.083248002825474,
+            "ci_lower_lift_percentage": 4.173004273979353,
+            "ci_upper_lift_percentage": 20.594145963406962,
+            "p_value": 0.002251779378629315
+        },
+        {
+            "week_number": 4,
+            "adjusted_rate_ratio": 1.1446086055095772,
+            "adjusted_lift_percentage": 14.460860550957722,
+            "ci_lower_lift_percentage": 6.269610064220199,
+            "ci_upper_lift_percentage": 23.283491772939623,
+            "p_value": 0.00036368847382769575
+        },
+        {
+            "week_number": 5,
+            "adjusted_rate_ratio": 1.1022667901280685,
+            "adjusted_lift_percentage": 10.22667901280685,
+            "ci_lower_lift_percentage": 2.260489574845481,
+            "ci_upper_lift_percentage": 18.813442187754315,
+            "p_value": 0.010957790145220693
+        },
+        {
+            "week_number": 6,
+            "adjusted_rate_ratio": 1.1254611319547465,
+            "adjusted_lift_percentage": 12.54611319547465,
+            "ci_lower_lift_percentage": 4.541711577362051,
+            "ci_upper_lift_percentage": 21.16338449304176,
+            "p_value": 0.001689591377363938
+        },
+        {
+            "week_number": 7,
+            "adjusted_rate_ratio": 1.0750202416526013,
+            "adjusted_lift_percentage": 7.502024165260135,
+            "ci_lower_lift_percentage": -0.32949957114754014,
+            "ci_upper_lift_percentage": 15.948903134861414,
+            "p_value": 0.06086452976054381
+        },
+        {
+            "week_number": 8,
+            "adjusted_rate_ratio": 1.000038571795,
+            "adjusted_lift_percentage": 0.003857179499999752,
+            "ci_lower_lift_percentage": -7.194736662897738,
+            "ci_upper_lift_percentage": 7.760821866874279,
+            "p_value": 0.9991925688004891
+        }
+    ],
+    "weekly_interaction_test": {
+        "wald_chi_square": 62.05772438602405,
+        "degrees_of_freedom": 7,
+        "p_value": 5.853493033406863e-11
+    },
+    "early_four_weeks": {
+        "log_rate_ratio": 0.2004947498648583,
+        "rate_ratio": 1.2220071965202761,
+        "lift_percentage": 22.20071965202761,
+        "ci_lower_lift_percentage": 16.467170009298073,
+        "ci_upper_lift_percentage": 28.216525586405883,
+        "p_value": 2.9000277740018264e-16
+    },
+    "later_weeks": {
+        "log_rate_ratio": 0.0719849215940249,
+        "rate_ratio": 1.074639140096418,
+        "lift_percentage": 7.463914009641792,
+        "ci_lower_lift_percentage": 2.385323151494867,
+        "ci_upper_lift_percentage": 12.794416805071851,
+        "p_value": 0.0035638972501377745
+    },
+    "later_minus_early_effect": {
+        "log_rate_ratio": -0.1285098282708334,
+        "rate_ratio": 0.8794049193462232,
+        "lift_percentage": -12.059508065377678,
+        "ci_lower_lift_percentage": -16.005008909134055,
+        "ci_upper_lift_percentage": -7.928675016618247,
+        "p_value": 4.0839113687492835e-08
+    }
+}

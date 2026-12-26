@@ -1,0 +1,19 @@
+{
+    "original_order_rows": 340249,
+    "exact_duplicate_rows_removed": 2155,
+    "rows_after_exact_deduplication": 338094,
+    "repeated_order_id_rows_removed": 1547,
+    "rows_after_order_id_deduplication": 336547,
+    "test_orders_excluded": 900,
+    "business_order_rows": 335647,
+    "delivered_orders": 316981,
+    "refund_orders": 10005,
+    "cancelled_orders": 8661,
+    "missing_ist_timestamps": 0,
+    "standardized_cities": {
+        "Bengaluru": 113433,
+        "Mumbai": 102716,
+        "Gurugram": 60086,
+        "Hyderabad": 59412
+    }
+}
