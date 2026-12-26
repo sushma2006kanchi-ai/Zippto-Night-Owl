@@ -55,12 +55,12 @@ No business orders were deleted merely because they had negative cost values.
 | Delivered orders since launch | 173,726 |
 | Night orders | 29,343 |
 | Night order share | 16.89% |
-| Day average order value | â‚¹575.30 |
-| Night average order value | â‚¹475.08 |
+| Day average order value | ₹575.30 |
+| Night average order value | ₹475.08 |
 | Day on-time delivery | 66.58% |
 | Night on-time delivery | 80.31% |
-| Day contribution per order | â‚¹97.17 |
-| Night contribution per order | -â‚¹22.78 |
+| Day contribution per order | ₹97.17 |
+| Night contribution per order | -₹22.78 |
 | Day refund rate | 1.81% |
 | Night refund rate | 2.72% |
 
@@ -101,30 +101,30 @@ Dashboard filters include city and date selection. Some experiment and precomput
 
 ```text
 Zippto_Night_Owl/
-â”‚
-â”œâ”€â”€ analysis.py
-â”œâ”€â”€ data_cleaning.py
-â”œâ”€â”€ create_clean_dataset.py
-â”œâ”€â”€ create_public_dataset.py
-â”œâ”€â”€ experiment_deep_dive.py
-â”œâ”€â”€ experiment_adjusted_analysis.py
-â”œâ”€â”€ dashboard.py
-â”‚
-â”œâ”€â”€ questions.md
-â”œâ”€â”€ cfo_memo.md
-â”œâ”€â”€ README.md
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ .gitignore
-â”‚
-â””â”€â”€ outputs/
-    â”œâ”€â”€ cleaning_summary.json
-    â”œâ”€â”€ analysis_answers.json
-    â”œâ”€â”€ contribution_margin_day_night.csv
-    â”œâ”€â”€ contribution_margin_by_city.csv
-    â”œâ”€â”€ contribution_margin_by_hour.csv
-    â”œâ”€â”€ refund_rate_by_day_type.csv
-    â”œâ”€â”€ experiment_summary.csv
-    â””â”€â”€ adjusted experiment results and supporting analysis
+│
+├── analysis.py
+├── data_cleaning.py
+├── create_clean_dataset.py
+├── create_public_dataset.py
+├── experiment_deep_dive.py
+├── experiment_adjusted_analysis.py
+├── dashboard.py
+│
+├── questions.md
+├── cfo_memo.md
+├── README.md
+├── requirements.txt
+├── .gitignore
+│
+└── outputs/
+    ├── cleaning_summary.json
+    ├── analysis_answers.json
+    ├── contribution_margin_day_night.csv
+    ├── contribution_margin_by_city.csv
+    ├── contribution_margin_by_hour.csv
+    ├── refund_rate_by_day_type.csv
+    ├── experiment_summary.csv
+    └── adjusted experiment results and supporting analysis
 ```
 
 ## 9. Running the Project
