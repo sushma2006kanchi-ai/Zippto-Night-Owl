@@ -1,0 +1,60 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Raw competition data
+/orders.csv
+/customers.csv
+/stores.csv
+/riders.csv
+/experiment_assignment.csv
+
+# Row-level cleaned data - keep private
+/outputs/cleaned_orders.csv
+/outputs/cleaned_delivered_orders.csv
+/outputs/cleaned_refund_orders.csv
+/outputs/cleaned_cancelled_orders.csv
+/outputs/excluded_test_orders.csv
+/outputs/refunds_linked_to_original_orders.csv
+/outputs/repeated_order_ids_audit.csv
+/outputs/unmatched_refunds_audit.csv
+/outputs/night_store_cost_allocation.csv
+/outputs/public_dashboard_data.csv
+
+# Temporary files
+*.log
+.DS_Store
+
+# Additional private source data
+/cost_rider_by_hour.csv
+/cost_sheet.json
+
+# Private row-level and audit outputs
+/outputs/cleaned_orders.csv
+/outputs/cleaned_delivered_orders.csv
+/outputs/cleaned_refund_orders.csv
+/outputs/cleaned_cancelled_orders.csv
+/outputs/public_dashboard_data.csv
+/outputs/excluded_test_orders.csv
+/outputs/night_store_cost_allocation.csv
+/outputs/refunds_linked_to_original_orders.csv
+/outputs/repeated_order_ids_audit.csv
+/outputs/unmatched_refunds_audit.csv
+
+# All remaining private row-level datasets and audit files
+/outputs/cleaned_orders.csv
+/outputs/cleaned_delivered_orders.csv
+/outputs/cleaned_refund_orders.csv
+/outputs/cleaned_cancelled_orders.csv
+/outputs/excluded_test_orders.csv
+/outputs/public_dashboard_data.csv
+/outputs/night_store_cost_allocation.csv
+/outputs/refunds_linked_to_original_orders.csv
+/outputs/repeated_order_ids_audit.csv
+/outputs/unmatched_refunds_audit.csv
